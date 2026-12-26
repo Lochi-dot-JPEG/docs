@@ -1,0 +1,31 @@
+* {
+  font-family: serif;
+}
+body {
+  color: black;
+  background-color: lightgrey;
+  max-width: 80rem;
+  padding: 2rem;
+  margin: auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-height: 30rem;
+  max-width: 100%;
+  text-align: center;
+}
+main,
+footer,
+nav {
+  font-size: 1.5em;
+}
+
+.split {
+  width: calc(50%);
+  padding: 0em;
+  float: left;
+}
