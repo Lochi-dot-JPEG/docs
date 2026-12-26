@@ -1,5 +1,6 @@
 site-name docs
-url https://lochek.codeberg.page/docs/
+url https://lochek.codeberg.page/
+subdomain /docs
 author me!!
 language en
 logo-path icon.png
