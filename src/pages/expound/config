@@ -1,0 +1,6 @@
+list-posts true
+needs-dates false
+show-in-header true
+show-in-feed false
+show-posts list
+group-posts year

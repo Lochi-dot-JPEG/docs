@@ -1,0 +1,8 @@
+site-name docs
+url https://lochek.codeberg.page/docs/
+author me!!
+language en
+logo-path icon.png
+feed-link blog/
+feed-subtitle no feed needed
+default-layout post.html
