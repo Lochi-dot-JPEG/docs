@@ -14,7 +14,7 @@ jobs:
         with:
           site: https://${{ forgejo.event.repository.owner.username }}.codeberg.page/${{ forgejo.event.repository.name }}/
           token: ${{ forgejo.token }}
-          source: public/
+          source: docs/
           strict: true
           # pretty-urls: true
           comment: ${{ forgejo.sha }}
